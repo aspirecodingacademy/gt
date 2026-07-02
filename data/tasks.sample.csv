@@ -1,0 +1,7 @@
+name,due_date,size
+Write project proposal,2026-07-03,Big
+Review pull requests,2026-07-02,Small
+Update dependencies,2026-07-10,Medium
+Prepare demo slides,2026-07-06,Medium
+File expense report,2026-06-30,Small
+Refactor auth module,2026-07-20,Big
